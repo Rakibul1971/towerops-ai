@@ -1,0 +1,39 @@
+{
+  "sites": {
+    "rows_in": 204,
+    "duplicates_dropped": 4,
+    "missing_lat_lon_filled": 9,
+    "missing_tower_type_filled": 7,
+    "rows_loaded": 200
+  },
+  "contracts": {
+    "rows_in": 398,
+    "duplicates_dropped": 8,
+    "missing_rent_filled": 9,
+    "unknown_site_dropped": 0,
+    "rows_loaded": 390
+  },
+  "energy": {
+    "rows_in": 2448,
+    "duplicates_dropped": 48,
+    "missing_grid_kwh_filled": 69,
+    "missing_diesel_litres_filled": 59,
+    "missing_dg_run_hours_filled": 0,
+    "missing_cost_recomputed": 84,
+    "negative_cost_recomputed": 11,
+    "unknown_site_or_month_dropped": 0,
+    "rows_loaded": 2400
+  },
+  "alarms": {
+    "rows_in": 10992,
+    "duplicates_dropped": 216,
+    "missing_duration_dropped": 326,
+    "invalid_duration_dropped": 129,
+    "unknown_type_or_site_dropped": 0,
+    "rows_loaded": 10321
+  },
+  "fact_outage": {
+    "rows_loaded": 2400,
+    "site_months_below_sla": 668
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "split": {
+    "train_target_months": [
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09"
+    ],
+    "test_target_months": [
+      "2025-10",
+      "2025-11",
+      "2025-12"
+    ],
+    "train_rows": 1400,
+    "test_rows": 600,
+    "n_features": 35
+  },
+  "regression": {
+    "models": {
+      "LinearRegression": {
+        "MAE": 15973.38,
+        "RMSE": 26338.0,
+        "R2": 0.8443
+      },
+      "RandomForestRegressor": {
+        "MAE": 17125.04,
+        "RMSE": 28928.77,
+        "R2": 0.8122
+      }
+    },
+    "best_model": "LinearRegression"
+  },
+  "classification": {
+    "models": {
+      "LogisticRegression": {
+        "cv_roc_auc_train": 0.7899,
+        "precision": 0.4112,
+        "recall": 0.8389,
+        "F1": 0.5519,
+        "ROC_AUC": 0.834
+      },
+      "RandomForestClassifier": {
+        "cv_roc_auc_train": 0.8011,
+        "precision": 0.5068,
+        "recall": 0.745,
+        "F1": 0.6033,
+        "ROC_AUC": 0.8291
+      },
+      "GradientBoostingClassifier": {
+        "cv_roc_auc_train": 0.7769,
+        "precision": 0.4556,
+        "recall": 0.7919,
+        "F1": 0.5784,
+        "ROC_AUC": 0.8263
+      }
+    },
+    "selected_by": "mean ROC-AUC, TimeSeriesSplit CV on training months",
+    "best_model": "RandomForestClassifier",
+    "best_params": {
+      "max_depth": null,
+      "min_samples_leaf": 10,
+      "n_estimators": 400
+    },
+    "tuned_test_metrics": {
+      "precision": 0.4809,
+      "recall": 0.7584,
+      "F1": 0.5885,
+      "ROC_AUC": 0.8295
+    },
+    "test_positive_rate": 0.2483
+  },
+  "clustering": {
+    "silhouette_by_k": {
+      "2": 0.6149,
+      "3": 0.4647,
+      "4": 0.4579,
+      "5": 0.4869,
+      "6": 0.51
+    },
+    "best_k": 2,
+    "clusters": [
+      {
+        "cluster_label": "High-cost, outage-prone DG sites",
+        "avg_energy_cost": 225097.0,
+        "avg_diesel_litres": 2044.8,
+        "avg_outage_minutes": 324.2,
+        "tenant_count": 2.1,
+        "sites": 41
+      },
+      {
+        "cluster_label": "Stable average sites",
+        "avg_energy_cost": 47543.0,
+        "avg_diesel_litres": 209.0,
+        "avg_outage_minutes": 126.4,
+        "tenant_count": 1.9,
+        "sites": 159
+      }
+    ]
+  },
+  "outage_risk_bands": {
+    "Low": 112,
+    "Med": 54,
+    "High": 34
+  }
+}

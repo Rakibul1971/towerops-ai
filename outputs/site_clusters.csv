@@ -1,0 +1,201 @@
+site_id,cluster,cluster_label,avg_energy_cost,avg_diesel_litres,avg_outage_minutes,tenant_count
+BAR-0001,0,Stable average sites,38496.37,53.18,152.89,2
+BAR-0002,0,Stable average sites,46096.81,51.48,76.43,3
+BAR-0003,1,"High-cost, outage-prone DG sites",226972.11,2063.39,184.5,1
+BAR-0004,1,"High-cost, outage-prone DG sites",216781.44,1970.74,256.42,1
+BAR-0005,0,Stable average sites,64380.7,415.47,319.9,1
+BAR-0006,1,"High-cost, outage-prone DG sites",227423.19,2067.5,386.33,2
+BAR-0007,1,"High-cost, outage-prone DG sites",221589.13,2014.45,442.58,2
+BAR-0008,0,Stable average sites,65613.68,395.12,73.3,1
+BAR-0009,1,"High-cost, outage-prone DG sites",224704.97,2042.78,297.0,3
+BAR-0010,1,"High-cost, outage-prone DG sites",229582.48,2087.12,322.18,2
+BAR-0011,1,"High-cost, outage-prone DG sites",229732.06,2088.46,325.02,1
+BAR-0012,0,Stable average sites,43703.52,51.92,142.51,3
+BAR-0013,0,Stable average sites,29715.59,54.72,109.1,1
+BAR-0014,1,"High-cost, outage-prone DG sites",228030.62,2073.01,76.46,3
+BAR-0015,0,Stable average sites,74544.4,405.96,160.34,2
+BAR-0016,0,Stable average sites,63407.21,416.98,141.51,1
+BAR-0017,0,Stable average sites,66994.64,435.62,185.18,1
+BAR-0018,1,"High-cost, outage-prone DG sites",219499.81,1946.97,230.06,1
+BAR-0019,1,"High-cost, outage-prone DG sites",217824.8,1980.23,186.04,3
+CTG-0001,1,"High-cost, outage-prone DG sites",231166.75,2101.51,354.92,3
+CTG-0002,0,Stable average sites,73658.77,422.88,87.71,3
+CTG-0003,0,Stable average sites,37747.58,53.08,162.74,2
+CTG-0004,0,Stable average sites,59146.16,399.97,132.8,1
+CTG-0005,0,Stable average sites,37970.84,199.22,89.86,2
+CTG-0006,0,Stable average sites,32954.03,50.56,134.62,2
+CTG-0007,0,Stable average sites,38902.52,182.84,137.08,2
+CTG-0008,0,Stable average sites,39641.39,49.6,120.39,3
+CTG-0009,0,Stable average sites,65047.48,416.53,159.17,2
+CTG-0010,0,Stable average sites,67415.56,418.78,101.28,2
+CTG-0011,0,Stable average sites,35162.3,50.89,47.81,2
+CTG-0012,0,Stable average sites,60948.46,391.54,57.71,1
+CTG-0013,1,"High-cost, outage-prone DG sites",248088.73,2255.34,247.47,3
+CTG-0014,0,Stable average sites,36342.07,52.92,96.51,3
+CTG-0015,0,Stable average sites,24432.47,53.85,129.1,1
+CTG-0016,0,Stable average sites,30753.88,52.53,87.52,2
+CTG-0017,0,Stable average sites,38488.41,218.75,135.45,2
+CTG-0018,0,Stable average sites,64578.28,407.29,60.08,1
+CTG-0019,1,"High-cost, outage-prone DG sites",213632.46,1898.71,386.98,1
+CTG-0020,0,Stable average sites,35527.05,49.75,73.72,2
+CTG-0021,0,Stable average sites,32329.55,196.7,30.36,1
+CTG-0022,0,Stable average sites,38960.88,53.32,84.58,2
+CTG-0023,0,Stable average sites,36124.04,210.68,154.88,1
+CTG-0024,0,Stable average sites,63991.28,402.64,61.54,1
+CTG-0025,0,Stable average sites,44551.7,51.91,75.18,3
+CTG-0026,0,Stable average sites,57878.15,368.27,41.83,1
+CTG-0027,0,Stable average sites,36343.7,47.12,109.12,2
+CTG-0028,0,Stable average sites,32096.51,51.17,81.03,2
+CTG-0029,0,Stable average sites,28410.61,52.1,23.14,1
+CTG-0030,0,Stable average sites,31159.01,48.97,101.06,1
+CTG-0031,0,Stable average sites,36877.09,51.26,143.99,2
+DHK-0001,0,Stable average sites,45507.01,50.71,17.68,3
+DHK-0002,0,Stable average sites,33640.57,50.74,79.37,1
+DHK-0003,0,Stable average sites,72339.57,386.08,88.22,3
+DHK-0004,0,Stable average sites,66620.54,392.75,27.96,2
+DHK-0005,0,Stable average sites,34870.22,209.82,51.47,1
+DHK-0006,0,Stable average sites,33175.94,50.94,24.52,2
+DHK-0007,1,"High-cost, outage-prone DG sites",218337.46,1984.88,189.18,1
+DHK-0008,0,Stable average sites,45937.6,55.79,47.12,3
+DHK-0009,0,Stable average sites,37771.94,219.28,219.48,1
+DHK-0010,0,Stable average sites,31610.59,55.92,15.74,2
+DHK-0011,0,Stable average sites,35761.58,53.2,127.24,2
+DHK-0012,0,Stable average sites,69921.76,418.03,120.14,2
+DHK-0013,1,"High-cost, outage-prone DG sites",231424.44,2154.37,360.44,1
+DHK-0014,0,Stable average sites,26753.83,51.92,69.49,1
+DHK-0015,0,Stable average sites,26297.93,49.0,83.88,1
+DHK-0016,0,Stable average sites,40474.28,50.22,20.59,3
+DHK-0017,0,Stable average sites,40280.98,50.59,98.98,3
+DHK-0018,1,"High-cost, outage-prone DG sites",218409.68,2028.56,193.72,3
+DHK-0019,0,Stable average sites,40042.43,218.28,86.65,2
+DHK-0020,0,Stable average sites,46646.15,222.09,120.29,3
+DHK-0021,0,Stable average sites,38301.52,50.94,66.52,2
+DHK-0022,0,Stable average sites,70861.31,431.81,183.78,2
+DHK-0023,1,"High-cost, outage-prone DG sites",226908.42,2062.8,537.01,2
+DHK-0024,0,Stable average sites,70049.44,408.89,106.08,2
+DHK-0025,0,Stable average sites,74036.85,412.4,70.49,3
+DHK-0026,0,Stable average sites,37800.82,200.52,101.06,2
+DHK-0027,0,Stable average sites,64723.18,395.3,101.79,2
+DHK-0028,1,"High-cost, outage-prone DG sites",220629.12,2007.36,143.97,3
+DHK-0029,0,Stable average sites,35055.45,51.07,37.85,2
+DHK-0030,0,Stable average sites,32555.65,49.65,150.08,2
+DHK-0031,0,Stable average sites,43623.7,51.42,47.6,3
+DHK-0032,0,Stable average sites,40976.47,208.54,105.58,2
+DHK-0033,0,Stable average sites,65669.15,421.08,65.55,2
+DHK-0034,0,Stable average sites,33362.75,48.18,21.17,2
+DHK-0035,0,Stable average sites,35939.75,52.92,78.93,2
+DHK-0036,0,Stable average sites,40830.14,52.79,118.58,3
+DHK-0037,0,Stable average sites,26604.35,53.72,79.72,1
+DHK-0038,0,Stable average sites,26726.53,56.66,224.56,1
+DHK-0039,0,Stable average sites,73163.26,396.41,165.01,3
+DHK-0040,0,Stable average sites,32490.9,51.28,20.32,2
+DHK-0041,1,"High-cost, outage-prone DG sites",220595.01,2005.41,193.58,1
+DHK-0042,0,Stable average sites,64786.78,377.56,39.08,2
+DHK-0043,0,Stable average sites,68324.05,422.27,131.99,2
+DHK-0044,0,Stable average sites,36848.65,51.46,77.3,2
+DHK-0045,0,Stable average sites,34986.91,50.18,32.69,2
+DHK-0046,0,Stable average sites,36771.88,45.42,126.52,2
+DHK-0047,0,Stable average sites,38981.06,52.37,17.85,3
+DHK-0048,0,Stable average sites,28606.34,54.81,242.08,1
+DHK-0049,0,Stable average sites,27699.64,49.28,61.28,1
+DHK-0050,0,Stable average sites,44637.24,48.96,106.78,3
+KHL-0001,1,"High-cost, outage-prone DG sites",225824.41,2052.96,512.85,3
+KHL-0002,0,Stable average sites,40163.05,211.36,156.16,2
+KHL-0003,0,Stable average sites,71797.65,410.34,148.49,2
+KHL-0004,0,Stable average sites,68188.89,408.33,146.27,3
+KHL-0005,1,"High-cost, outage-prone DG sites",228745.04,2102.24,480.77,2
+KHL-0006,0,Stable average sites,34607.58,49.08,183.18,2
+KHL-0007,0,Stable average sites,31868.58,49.18,62.76,2
+KHL-0008,0,Stable average sites,62131.81,395.92,211.81,1
+KHL-0009,0,Stable average sites,43675.18,51.4,94.45,3
+KHL-0010,0,Stable average sites,25694.16,54.25,35.98,1
+KHL-0011,0,Stable average sites,72603.43,418.84,116.27,2
+KHL-0012,0,Stable average sites,36028.66,211.92,26.67,1
+KHL-0013,0,Stable average sites,61162.62,411.06,153.58,1
+KHL-0014,0,Stable average sites,65334.23,391.12,69.92,1
+KHL-0015,0,Stable average sites,33346.62,51.28,126.12,2
+KHL-0016,0,Stable average sites,29581.59,52.38,181.15,1
+KHL-0017,0,Stable average sites,29917.01,53.8,109.67,1
+KHL-0018,0,Stable average sites,41666.43,47.01,68.38,2
+KHL-0019,1,"High-cost, outage-prone DG sites",213422.58,1940.2,104.51,3
+MYM-0001,0,Stable average sites,27545.14,52.26,108.9,2
+MYM-0002,1,"High-cost, outage-prone DG sites",226286.18,2057.15,483.02,3
+MYM-0003,0,Stable average sites,56792.07,417.01,61.13,1
+MYM-0004,0,Stable average sites,67152.43,417.26,143.16,2
+MYM-0005,0,Stable average sites,36691.73,212.39,85.21,2
+MYM-0006,0,Stable average sites,75549.09,419.39,321.77,3
+MYM-0007,0,Stable average sites,39234.93,204.92,134.92,2
+MYM-0008,0,Stable average sites,44518.35,206.84,126.02,3
+MYM-0009,0,Stable average sites,37905.96,204.6,128.2,2
+MYM-0010,1,"High-cost, outage-prone DG sites",218766.91,1988.77,287.28,3
+MYM-0011,0,Stable average sites,34656.6,53.84,203.9,2
+MYM-0012,0,Stable average sites,40767.78,51.03,228.07,3
+MYM-0013,0,Stable average sites,68926.42,382.67,444.82,2
+MYM-0014,1,"High-cost, outage-prone DG sites",236070.9,2146.1,554.4,2
+MYM-0015,1,"High-cost, outage-prone DG sites",232435.04,2113.07,218.93,3
+MYM-0016,0,Stable average sites,39440.8,194.38,84.93,2
+RAJ-0001,0,Stable average sites,36829.02,47.41,77.39,2
+RAJ-0002,0,Stable average sites,39571.06,54.94,162.33,2
+RAJ-0003,0,Stable average sites,40771.99,54.07,106.86,3
+RAJ-0004,0,Stable average sites,38184.39,53.77,90.46,2
+RAJ-0005,0,Stable average sites,74623.69,429.74,102.67,3
+RAJ-0006,1,"High-cost, outage-prone DG sites",214309.96,1948.27,433.92,2
+RAJ-0007,0,Stable average sites,27680.79,51.18,37.55,1
+RAJ-0008,1,"High-cost, outage-prone DG sites",222553.18,2023.21,355.36,3
+RAJ-0009,0,Stable average sites,30011.76,54.68,138.23,1
+RAJ-0010,0,Stable average sites,75464.42,384.83,204.88,3
+RAJ-0011,0,Stable average sites,64115.01,412.95,171.78,1
+RAJ-0012,0,Stable average sites,62734.97,418.62,50.01,1
+RAJ-0013,0,Stable average sites,71422.27,388.71,104.02,3
+RAJ-0014,1,"High-cost, outage-prone DG sites",221665.98,2051.28,248.47,3
+RAJ-0015,1,"High-cost, outage-prone DG sites",218754.49,1988.69,257.64,1
+RAJ-0016,1,"High-cost, outage-prone DG sites",236903.0,2153.66,143.46,2
+RAJ-0017,1,"High-cost, outage-prone DG sites",228999.87,2081.82,445.62,3
+RAJ-0018,0,Stable average sites,74090.71,381.94,227.07,3
+RAJ-0019,0,Stable average sites,67607.75,397.4,119.37,2
+RAJ-0020,0,Stable average sites,43939.59,205.54,147.33,3
+RAJ-0021,1,"High-cost, outage-prone DG sites",220183.01,2001.67,324.17,1
+RAJ-0022,0,Stable average sites,61375.34,409.42,90.17,1
+RAJ-0023,0,Stable average sites,73948.41,387.58,350.18,3
+RAJ-0024,0,Stable average sites,44366.64,205.52,166.38,2
+RNG-0001,0,Stable average sites,33940.7,50.15,57.64,1
+RNG-0002,0,Stable average sites,30481.87,51.74,171.06,1
+RNG-0003,0,Stable average sites,65940.45,401.52,155.45,2
+RNG-0004,0,Stable average sites,65005.66,435.85,206.09,1
+RNG-0005,0,Stable average sites,61938.92,439.83,139.16,1
+RNG-0006,0,Stable average sites,39631.29,204.16,539.19,2
+RNG-0007,0,Stable average sites,26574.19,47.42,51.0,1
+RNG-0008,0,Stable average sites,68903.39,408.05,257.62,2
+RNG-0009,0,Stable average sites,78702.07,416.74,25.11,3
+RNG-0010,0,Stable average sites,33640.49,49.67,117.8,2
+RNG-0011,0,Stable average sites,36142.43,49.38,64.73,2
+RNG-0012,0,Stable average sites,64950.56,418.83,100.9,1
+RNG-0013,0,Stable average sites,60651.15,435.36,176.49,1
+RNG-0014,0,Stable average sites,69384.19,412.92,103.74,2
+RNG-0015,0,Stable average sites,65363.86,409.41,184.35,1
+RNG-0016,0,Stable average sites,37114.55,193.87,376.62,1
+RNG-0017,1,"High-cost, outage-prone DG sites",216307.98,2020.2,243.1,3
+SYL-0001,0,Stable average sites,29390.63,50.88,115.84,1
+SYL-0002,1,"High-cost, outage-prone DG sites",221689.5,2015.37,249.27,1
+SYL-0003,0,Stable average sites,28538.3,51.29,310.08,1
+SYL-0004,1,"High-cost, outage-prone DG sites",230411.25,2042.17,337.08,1
+SYL-0005,0,Stable average sites,43587.74,198.89,161.0,3
+SYL-0006,0,Stable average sites,27869.78,52.62,49.21,1
+SYL-0007,0,Stable average sites,41846.3,212.98,255.5,2
+SYL-0008,0,Stable average sites,44605.25,210.33,137.55,3
+SYL-0009,0,Stable average sites,72237.76,409.71,286.55,3
+SYL-0010,0,Stable average sites,64919.79,421.21,107.9,1
+SYL-0011,0,Stable average sites,43287.01,202.24,233.6,3
+SYL-0012,1,"High-cost, outage-prone DG sites",235410.84,2115.92,166.5,3
+SYL-0013,0,Stable average sites,44198.59,202.05,157.92,2
+SYL-0014,0,Stable average sites,70203.59,408.52,208.29,3
+SYL-0015,1,"High-cost, outage-prone DG sites",234906.28,2135.51,688.32,2
+SYL-0016,0,Stable average sites,37264.45,49.46,241.98,2
+SYL-0017,0,Stable average sites,31384.42,55.01,106.06,2
+SYL-0018,0,Stable average sites,33049.44,207.28,223.28,1
+SYL-0019,0,Stable average sites,66108.48,413.97,101.72,1
+SYL-0020,0,Stable average sites,64125.21,404.81,251.24,2
+SYL-0021,1,"High-cost, outage-prone DG sites",236570.88,2150.63,200.54,3
+SYL-0022,1,"High-cost, outage-prone DG sites",213256.79,1938.7,702.12,1
+SYL-0023,1,"High-cost, outage-prone DG sites",224171.2,1933.9,540.4,2
+SYL-0024,0,Stable average sites,72214.31,411.78,148.13,3
